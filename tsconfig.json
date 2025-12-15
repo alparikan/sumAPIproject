@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es2020",                             /* Çıktı JavaScript sürümü */
+    "module": "commonjs",                           /* Hangi Modül sistemi kullanılacak (Node için) */
+    "rootDir": "./src",                             /* Kaynak dosyaların kök dizini */
+    "moduleResolution": "node",                     /* Modülleri nasıl bulacağını belirtir */
+    
+    "esModuleInterop": true,                        /* ES Modülleri ile CommonJS arasındaki uyumluluğu artırır */
+    "forceConsistentCasingInFileNames": true,       /* Büyük/küçük harf duyarlılığını zorlar */
+    "strict": true,                                 /* Tüm sıkı tip kontrol kurallarını etkinleştirir */
+    "skipLibCheck": true                            /* Tip tanımlama dosyalarını kontrol etmeyi atla (Hızı artırır) */
+  }
+}
